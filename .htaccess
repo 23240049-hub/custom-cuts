@@ -1,0 +1,19 @@
+# CUSTOM CUTS - SEGURIDAD
+
+# Desactivar listado de directorios
+
+Options -Indexes
+
+# Activar reglas de seguridad
+
+RewriteEngine On
+
+# Proteger carpetas internas del sistema
+
+RewriteRule ^(BaseDatos|Configuracion|Controladores|Modelo|Persistencia|Pruebas|Servicios|Vista)(/|$) - [F,L,NC]
+
+# Proteger archivos de configuracion y respaldo
+
+<FilesMatch "(?i)(^\.|\.sql$|\.ini$|\.log$|\.bak$|\.zip$)">
+    Require all denied
+</FilesMatch>

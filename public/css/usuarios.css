@@ -1,0 +1,92 @@
+/* CUSTOM CUTS - MODULO DE USUARIOS */
+
+/* SELECT DE ROLES */
+
+.pagina-panel select {
+    width: 100%;
+    background: #181818;
+    color: #FFFFFF;
+    border: 1px solid #444444;
+    border-radius: 6px;
+    padding: 12px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    margin-bottom: 18px;
+    box-sizing: border-box;
+}
+
+.pagina-panel select:focus {
+    outline: none;
+    border-color: #C9A45C;
+}
+
+.pagina-panel select:disabled {
+    background: #303030;
+    color: #AAAAAA;
+    cursor: not-allowed;
+}
+
+/* MOSTRAR CONTRASENAS */
+
+.mostrar-contrasena {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 5px 0 20px;
+}
+
+.mostrar-contrasena input[type="checkbox"] {
+    width: 17px;
+    height: 17px;
+    margin: 0;
+    accent-color: #C9A45C;
+    cursor: pointer;
+}
+
+.mostrar-contrasena label {
+    margin: 0;
+    color: #DDDDDD;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* AVISOS */
+
+.aviso-seguridad {
+    background: #30291E;
+    border-left: 3px solid #C9A45C;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 20px;
+    color: #E0D6C5;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* ROLES */
+
+.rol-administrador {
+    display: inline-block;
+    background: #30291E;
+    color: #C9A45C;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.rol-recepcionista {
+    display: inline-block;
+    background: #283644;
+    color: #A9C9ED;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.cuenta-propia {
+    color: #C9A45C;
+    font-size: 12px;
+    margin-left: 5px;
+}

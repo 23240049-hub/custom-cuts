@@ -1,0 +1,190 @@
+/* =====================================
+   CUSTOM CUTS
+   DISEÑO GENERAL DE MODULOS CRUD
+   ===================================== */
+
+/* CONTENEDORES */
+
+.bloque-modulo {
+    background: #242424;
+    border: 1px solid #3A3A3A;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.bloque-modulo h2 {
+    text-align: left;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+/* FORMULARIOS */
+
+.campos-formulario {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.acciones-formulario {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.acciones-formulario button {
+    width: auto;
+    padding: 13px 25px;
+}
+
+.boton-secundario {
+    text-decoration: none;
+    padding: 12px 20px;
+    border: 1px solid #777777;
+    border-radius: 6px;
+    color: white;
+}
+
+/* BUSCADOR */
+
+.buscador {
+    max-width: 280px;
+    margin: 0;
+}
+
+/* TABLAS */
+
+.tabla-modulo {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.tabla-modulo th,
+.tabla-modulo td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #444444;
+    white-space: nowrap;
+    font-size: 14px;
+}
+
+.tabla-modulo th {
+    background: #181818;
+    color: #C9A45C;
+}
+
+.tabla-modulo tbody tr:hover {
+    background: #303030;
+}
+
+/* ESTADOS */
+
+.estado-activo {
+    background: #233F2B;
+    color: #95E4A3;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.estado-inactivo {
+    background: #502929;
+    color: #F2A3A3;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+/* BOTONES DE ACCIONES */
+
+.acciones-tabla {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.boton-editar {
+    text-decoration: none;
+    color: #181818;
+    background: #C9A45C;
+    padding: 9px 13px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.boton-editar:hover {
+    background: #E0BD75;
+}
+
+.boton-baja {
+    background: #853D3D;
+    color: white;
+    padding: 9px 13px;
+    font-size: 12px;
+    width: auto;
+}
+
+.boton-baja:hover {
+    background: #AD4B4B;
+}
+
+.boton-reactivar {
+    background: #356B46;
+    color: white;
+    padding: 9px 13px;
+    font-size: 12px;
+    width: auto;
+}
+
+.boton-reactivar:hover {
+    background: #478D5D;
+}
+
+/* MENSAJES */
+
+.mensaje-exito {
+    background: #233F2B;
+    color: #A6E8B1;
+    padding: 15px;
+    border-radius: 7px;
+    margin-bottom: 20px;
+}
+
+.total-registros {
+    color: #AAAAAA;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+/* DISEÑO RESPONSIVO */
+
+@media (max-width: 1000px) {
+
+    .campos-formulario {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+
+    .campos-formulario {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .bloque-modulo {
+        padding: 18px;
+    }
+
+    .buscador {
+        max-width: 100%;
+    }
+
+    .acciones-formulario button {
+        width: 100%;
+    }
+}

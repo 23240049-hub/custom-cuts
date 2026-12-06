@@ -1,0 +1,26 @@
+# CUSTOM CUTS - ARCHIVOS PRIVADOS
+
+# Configuracion privada
+/Configuracion/Entorno.php
+
+# Respaldos de base de datos
+*.sql
+*.sql.gz
+*.bak
+*.zip
+
+# Variables de entorno
+.env
+.env.*
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Configuracion del editor
+.vscode/
+.idea/
+
+# Archivos del sistema
+Thumbs.db
+.DS_Store
