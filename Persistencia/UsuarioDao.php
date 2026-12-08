@@ -205,4 +205,4 @@ class UsuarioDao
 
         return (int) $consulta->fetchColumn();
     }
-}
+}   
